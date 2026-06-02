@@ -9,3 +9,5 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 8.0.0
+URL: https://github.com/lidefi87/minipkg3
+BugReports: https://github.com/lidefi87/minipkg3/issues
